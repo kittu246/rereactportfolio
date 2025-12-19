@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.navLinks>a{
+
+    color:orangered;
+    margin-inline: 10px;
+}
+
+.footerLinks>a{
+
+    color:rgb(107, 106, 106);
+    margin-inline: 10px;
+}
